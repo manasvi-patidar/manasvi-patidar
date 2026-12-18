@@ -116,8 +116,9 @@ React · TypeScript · Node.js · Express · PostgreSQL · Prisma · JWT
 
 **✦ What I Work With**
 
-Full-Stack Development  
-Backend Engineering
+Machine Learning    
+Backend Engineering  
+Full-Stack 
 
 <br>
 
@@ -128,7 +129,6 @@ Backend Engineering
 
 **✦ Currently Exploring**
 
-Machine Learning  
 Deep Learning  
 Generative AI  
 Agentic AI
@@ -142,8 +142,9 @@ Agentic AI
 
 **✦ On My Radar**
 
-System Design  
-Distributed Systems
+MLOps & LLMOps  
+Diffusion Models
+Multimodal AI
 
 <br>
 
@@ -170,11 +171,37 @@ There’s usually room to make it clearer, cleaner, or better.
 
 ## ✦ GitHub Activity
 
+<!-- Contribution Graph -->
+
+<div align="center">
+
+<img
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=manasvi-patidar&bg_color=3A3A3A&color=FDFBD4&line=FDFBD4&point=FDFBD4&area=true&hide_border=true"
+width="80%"
+/>
+
+</div>
+
+<!-- Current Streak -->
+
 <div align="center">
 
 <img
 src="https://github-readme-streak-stats.herokuapp.com/?user=manasvi-patidar&hide_border=true&background=3A3A3A&ring=FDFBD4&fire=FDFBD4&currStreakLabel=FDFBD4&sideLabels=FDFBD4&dates=FDFBD4&currStreakNum=FDFBD4&sideNums=FDFBD4"
-width="75%"
+width="60%"
+/>
+
+<br/>
+
+</div>
+
+<!-- Most used Languages -->
+
+<div align="center">
+
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=manasvi-patidar&layout=compact&hide_border=true&bg_color=3A3A3A&title_color=FDFBD4&text_color=FDFBD4"
+width="40%"
 />
 
 <br/>
