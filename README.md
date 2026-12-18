@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=3A3A3A&height=160&section=header&text=Manasvi%20Patidar&fontSize=32&fontColor=FDFBD4&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20Exploring%20ML%2C%20GenAI%20and%20Agentic%20AI&descSize=18&descColor=b08968&descAlignY=65&animation=fadeIn" width="100%" alt="Manasvi Patidar - Full-Stack Engineer | Exploring ML, GenAI and Agentic AI" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=3A3A3A&height=160&section=header&text=Manasvi%20Patidar&fontSize=32&fontColor=FDFBD4&fontAlignY=38&desc=ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Exploring%20GenAI%20and%20Agentic%20AI&descSize=18&descColor=b08968&descAlignY=65&animation=fadeIn" width="100%" alt="Manasvi Patidar - ML Engineer | Full-Stack Developer | Exploring GenAI and Agentic AI" />
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=16&duration=3500&pause=1200&color=BD9875&center=true&vCenter=true&width=680&height=35&lines=%E2%86%92+Building+thoughtful+full-stack+applications+%E2%9C%A7;%E2%86%92+Curious+about+what%27s+under+the+hood+%E2%99%A1;%E2%86%92+Exploring+AI%2FML+%C2%B7+Deep+Learning+%C2%B7+Generative+AI+%C2%B7+Agentic+AI+%E2%9C%A6" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=16&duration=3500&pause=1200&color=BD9875&center=true&vCenter=true&width=680&height=35&lines=%E2%86%92+Building+and+training+Machine+Learning+models+%E2%9C%A7;%E2%86%92+Building+end-to-end+full-stack+applications+%E2%9A%99;%E2%86%92+Exploring+Generative+AI+%26+Agentic+AI+%E2%9C%A6" alt="Building and training Machine Learning models | Building end-to-end full-stack applications | Exploring Generative AI and Agentic AI" />
 
 </div>
 
 ## ✦ A little about me
 
-I'm a final-year **B.Tech CSE undergraduate (2023–2027)** and **Full-Stack Engineer** specializing in the **MERN stack**.
+I'm a final-year **B.Tech CSE undergraduate (2023–2027)** working across **Machine Learning and Full-Stack Development**.
 
-I build and deploy real-world applications backed by strong **Computer Science fundamentals**, while expanding into **AI/ML** — with a growing focus on **Deep Learning, Generative AI, and Agentic AI**.
+I build end-to-end ML solutions and deploy full-stack applications using the **MERN stack**, backed by strong **Computer Science fundamentals**. I'm also exploring **Deep Learning, Generative AI, and Agentic AI**, with a focus on building intelligent, real-world applications.
 
 ## ✦ Tech Arsenal
 
@@ -48,8 +48,10 @@ I build and deploy real-world applications backed by strong **Computer Science f
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" height="24" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=FFFFFF" height="24" />
 
-### Data Science & Analysis
+### AI/ML & Data Science
 
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=FFFFFF" height="24" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=FFFFFF" height="24" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="24" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="24" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" height="24" />
@@ -223,3 +225,9 @@ width="40%"
     <img src="https://img.shields.io/badge/Email-3A3A3A?style=flat-square&logo=gmail&logoColor=FDFBD4&labelColor=4A4A4A" />
   </a>
 </p>
+
+<!-- Profile Views Counter -->
+
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=manasvi-patidar&label=Profile%20Views&color=3A3A3A&style=flat-square" />
+</div>
